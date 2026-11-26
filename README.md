@@ -3,22 +3,22 @@
 
 ## Tiến độ dự án
 
-**Overall Progress: 30%**
+**Overall Progress: 90%**
 
-`░░░░░░░░░░` 30%
+`░░░░░░░░░░` 90%
 
 | Hạng mục | Tiến độ | Trạng thái |
 |---|---:|---|
 | Phân tích yêu cầu | 100% | Đã bắt đầu |
-| Thiết kế kiến trúc | 100% | Chưa bắt đầu |
-| TCP Server & Client | 100% | Chưa bắt đầu |
+| Thiết kế kiến trúc | 100% | Đã bắt đầu |
+| TCP Server & Client | 100% | Đã bắt đầu |
 | UDP Server & Client | 100% | Đã bắt đầu |
 | WebSocket Server & Client | 100% | Đã bắt đầu |
-| Common & Message | 100% | Chưa bắt đầu |
-| Giao diện GUI | 100% | Chưa bắt đầu |
-| Tích hợp hệ thống | 60% | Chưa bắt đầu |
-| Kiểm thử | 80% | Chưa bắt đầu |
-| Báo cáo & thuyết trình | 50% | Chưa bắt đầu |
+| Common & Message | 100% | Đã bắt đầu |
+| Giao diện GUI | 100% | Đã bắt đầu |
+| Tích hợp hệ thống | 100% | Đã bắt đầu |
+| Kiểm thử | 100% | Đã bắt đầu |
+| Báo cáo & thuyết trình | 50% | Đang thực hiện |
 
 ## Thành viên
 
