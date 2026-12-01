@@ -36,7 +36,7 @@ UDM_15 - Broadcast Message đa giao thức là hệ thống truyền và phát
 thông điệp từ một Server đến nhiều Client thông qua các giao thức
 mạng khác nhau.
 
-Dự án được xây dựng bằng C++ và Qt Framework, hỗ trợ ba giao thức
+Dự án được xây dựng bằng C# và Qt Framework, hỗ trợ ba giao thức
 TCP, UDP và WebSocket.
 
 Mục tiêu:
