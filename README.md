@@ -72,7 +72,7 @@ Hệ thống gồm ba thành phần chính:
 ## Yêu cầu môi trường
 
 - Hệ điều hành: Windows 10/11 64-bit.
-- Ngôn ngữ: C++.
+- Ngôn ngữ: C#.
 - Framework: Qt 6.12.
 - IDE: Qt Creator.
 - Compiler: MinGW 64-bit.
