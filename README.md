@@ -18,7 +18,7 @@
 | Giao diện GUI | 100% | Đã bắt đầu |
 | Tích hợp hệ thống | 100% | Đã bắt đầu |
 | Kiểm thử | 100% | Đã bắt đầu |
-| Báo cáo & thuyết trình | 50% | Đang thực hiện |
+| Báo cáo & thuyết trình | 70% | Đang thực hiện |
 
 ## Thành viên
 
