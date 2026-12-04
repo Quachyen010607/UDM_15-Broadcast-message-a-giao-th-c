@@ -3,9 +3,9 @@
 
 ## Tiến độ dự án
 
-**Overall Progress: 90%**
+**Overall Progress: 100%**
 
-`░░░░░░░░░░` 90%
+`░░░░░░░░░░` 100%
 
 | Hạng mục | Tiến độ | Trạng thái |
 |---|---:|---|
@@ -18,7 +18,7 @@
 | Giao diện GUI | 100% | Đã bắt đầu |
 | Tích hợp hệ thống | 100% | Đã bắt đầu |
 | Kiểm thử | 100% | Đã bắt đầu |
-| Báo cáo & thuyết trình | 70% | Đang thực hiện |
+| Báo cáo & thuyết trình | 100% | Đang thực hiện |
 
 ## Thành viên
 
