@@ -168,7 +168,7 @@ Bằng chứng kiểm thử lưu tại `Extra/TC/`.
 
 ## Demo
 
-- Video: Chưa cập nhật.
+- Video: (https://youtu.be/H76RhPQ7vWA)
 - Slide: `PPTX/Thuyet_trinh.pptx`
 - Báo cáo: `DOCX/Bao_cao.docx`
 
